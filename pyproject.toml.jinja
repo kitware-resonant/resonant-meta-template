@@ -33,6 +33,7 @@ classifiers = [
   {%- for python_minor_version in range(min_python_minor_version, max_python_minor_version + 1) %}
   "Programming Language :: Python :: 3.{{ python_minor_version }}",
   {%- endfor %}
+  "Typing :: Typed",
 ]
 {%- endif %}
 dependencies = [
